@@ -1,14 +1,22 @@
 
 import './App.css';
 
-function App() {
+import Hero from './components/Hero/Hero.jsx';
+import Services from './components/services/Services.jsx';
+import Portfolio from './components/portfolio/Portfolio.jsx';
+import Contact from './components/contact/Contact.jsx';
+
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-       <div> hello world</div>
-      </header>
+    <div >
+      <Hero/>
+      <Services />
+      <Portfolio />
+      <Contact />
+
+
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
