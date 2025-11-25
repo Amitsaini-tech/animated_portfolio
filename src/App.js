@@ -8,12 +8,11 @@ import Contact from './components/contact/Contact.jsx';
 
 const App = () => {
   return (
-    <div >
-      <Hero/>
-      <Services />
-      <Portfolio />
-      <Contact />
-
+    <div className="container">
+      <section className="#home"><Hero /></section>
+      <section className='#service'><Services /></section>
+      <section className='#portfolio'><Portfolio /></section>
+      <section className='contact'><Contact /></section>
 
     </div>
   )
